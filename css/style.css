@@ -1,4 +1,9 @@
 header{
+    display: flex;
+    justify-content: flex-end;
+    width: 80%;
+    margin: 0 auto;
+    box-sizing: border-box;
     nav{
         display: none;
     }
@@ -99,7 +104,25 @@ footer{
             }            
         }
     }
+
+    #hero{
+        display: flex;
+        position: static;
+        flex-direction: row;
+        justify-content: space-between;
+        img{
+            position: static;
+            flex-grow:1;
+        }
+        article{
+            position: static;
+            flex-grow:1;
+            p{
+                color: black;
+            }
+        }
+    }
     main{
-        grid-template-columns: 1fr 1fr 1fr 1fr;       
+        grid-template-columns: 1fr 2fr 1fr;       
     }
 }
