@@ -1,0 +1,23 @@
+main{
+    display:grid;
+    grid-template-columns: 1fr;
+    gap: 8px;
+    background-color: black;
+    width: 80%;
+    margin: 0 auto;
+    padding: 80px;
+    box-sizing: border-box;
+    section{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: aquamarine;
+        height: 100px;
+    }
+}
+
+@media screen and (min-width: 768px){
+    main{
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+    }
+}
