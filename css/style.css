@@ -84,6 +84,12 @@ footer{
     justify-content: center;
     align-items: center;
     gap: 20px;
+    background-color: white;
+    transition: all 0.3s ease-in-out;
+    &:hover{
+        gap: 200px;
+        background-color: rgb(26, 26, 26);        
+    }
     .box{
         cursor: pointer;
         width: 100px;
@@ -100,6 +106,12 @@ footer{
         width: 100px;
         height: 100px;
         background-color: rgb(88, 112, 221);
+        transition: all 0.3s ease-in-out;
+        &:hover{
+            transform: scale(0.2) rotate(-360deg) translateX(500px);
+            border-radius: 50%;
+            background-color: rgb(212, 89, 89);
+        }
     }
 }
 
